@@ -450,5 +450,14 @@
    "url": "https://www.sozcu.com.tr/son-dakika-enag-ekim-ayi-enflasyon-rakamlarini-acikladi-p375428",
    "note": "Sözcü, 3 Kasım 2026 (also Milli Gazete, 3 Kasım 2026)"
   }
+ },
+ "2026-11": {
+  "source": "https://www.ozgunkocaeli.com.tr/enag-kasim-2026-enflasyon-orani-aylik-yillik",
+  "annual": 44.57,
+  "verification": {
+   "status": "confirmed",
+   "url": "https://www.demokrathaber.org/kasim-ayinda-yillik-enflasyon-tuike-gore-yuzde-3008-enaga-gore-yuzde-4457",
+   "note": "Demokrat Haber, 3 Aralık 2026 (first source Özgün Kocaeli, 3 Aralık 2026)"
+  }
  }
 }
